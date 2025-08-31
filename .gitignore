@@ -1,0 +1,9 @@
+# Ignore Visual Studio settings
+.vs/
+
+# Ignore solution file
+AlgorithmsDataStructuresCourse.sln
+
+# Ignore project folder
+AlgorithmsDataStructuresCourse/bin/
+AlgorithmsDataStructuresCourse/obj/
